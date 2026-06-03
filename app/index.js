@@ -32,7 +32,7 @@ app.get('/', (req, res) => {
         </style>
       </head>
       <body>
-        <h1>📝 Min Blogg</h1>
+        <h1>📝 Min Blogg – Version 2</h1>
         <form action="/nytt-inlagg" method="POST">
           <input type="text" name="titel" placeholder="Titel" required />
           <textarea name="innehall" placeholder="Skriv ditt inlägg här..." rows="4" required></textarea>
